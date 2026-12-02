@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Aptitude Practice Pack",
+    "price": 499,
+    "description": "Timed numerical and logical reasoning sets with worked answers."
+  },
+  {
+    "id": 2,
+    "name": "JavaScript Fundamentals Test",
+    "price": 799,
+    "description": "Thirty questions covering closures, scope and async basics."
+  },
+  {
+    "id": 3,
+    "name": "SQL Query Workbook",
+    "price": 649,
+    "description": "Hands-on query exercises against a sample retail schema."
+  },
+  {
+    "id": 4,
+    "name": "System Design Primer",
+    "price": 1299,
+    "description": "Case studies on caching, queues and data partitioning."
+  },
+  {
+    "id": 5,
+    "name": "React Hooks Challenge Set",
+    "price": 899,
+    "description": "Component exercises focused on state and effects."
+  },
+  {
+    "id": 6,
+    "name": "Python Data Wrangling Lab",
+    "price": 749,
+    "description": "Pandas tasks on messy real-world CSV files."
+  },
+  {
+    "id": 7,
+    "name": "Communication Skills Rubric",
+    "price": 299,
+    "description": "Assessor rubric for written and spoken responses."
+  },
+  {
+    "id": 8,
+    "name": "DevOps Pipeline Scenarios",
+    "price": 1099,
+    "description": "CI/CD troubleshooting scenarios with sample logs."
+  },
+  {
+    "id": 9,
+    "name": "Cloud Cost Review Kit",
+    "price": 999,
+    "description": "Exercises on reading and reducing a cloud bill."
+  },
+  {
+    "id": 10,
+    "name": "Secure Coding Checklist",
+    "price": 599,
+    "description": "Common vulnerabilities with code samples to review."
+  },
+  {
+    "id": 11,
+    "name": "Data Structures Drill",
+    "price": 549,
+    "description": "Arrays, maps and trees under time pressure."
+  },
+  {
+    "id": 12,
+    "name": "Behavioural Interview Guide",
+    "price": 399,
+    "description": "Structured questions and scoring notes for interviewers."
+  }
+]
